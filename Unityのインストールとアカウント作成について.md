@@ -54,8 +54,8 @@ Nextをクリックします。
 <br>
 <br>
 「Android Build Support」、「Windows Store.NET」、「Windows Store IL2CPP」に  
-追加でチェックを入れ、  
-（もうチェックがされていたら構いません）Nextをクリックします。
+追加でチェックを入れ、  （もうチェックがされていたら構いません）  
+Nextをクリックします。
 <br>
 <br>
 次にUnityのインストール場所を設定します。

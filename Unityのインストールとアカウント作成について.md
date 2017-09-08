@@ -53,7 +53,7 @@ Nextをクリックします。
 <br>
 <br>
 <br>
-「Android Build Support」、「Windows Store.NET」、「Windows Store IL2CPP」に
+「Android Build Support」、「Windows Store.NET」、「Windows Store IL2CPP」に  
 追加でチェックを入れ、  
 （もうチェックがされていたら構いません）Nextをクリックします。
 <br>

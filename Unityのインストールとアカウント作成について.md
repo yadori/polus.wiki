@@ -133,8 +133,53 @@ Finishをクリックした後に自動的に起動されます）
 <br>
 <br>
 
-最後に「Create a Unity ID」をクリックし、Unityのアカウント取得は完了です。
-サインイン画面に戻り、設定したメールアドレスとパスワードでサインインしてください。
+全て入力し終わったら「Create a Unity ID」をクリックします。
+<br>
+<br>
+先ほど登録したメールアドレスにUnityからメールが届くので確認します。
+
+メール内の「Link to confirm email」をクリックします。
+<br>
+
+元のUnityを起動した画面に戻り、「Continue」を押します。
+「Unity ID Confirmed!」と表示されれば成功です。
+
+サインイン画面に行き、設定したメールアドレスとパスワードでサインインしてください。
 登録したパスワードとメールアドレスは必ず忘れないようにしておきましょう。
+<br>
+<br>
+<br>
+サインインをすると、License managemantの画面に映ります。
+<br>
+<br>
+
+![unity8](https://user-images.githubusercontent.com/29133489/30198464-d0cb0df8-94a8-11e7-9a91-ce6a3c0c6472.PNG)
+<br>
+<br>
+<br>
+画像右のUnity Personalを選択し、Nextをクリックします。
+
+次に、会社や組織について聞かれます。
+
+<br>
+<br>
+
+![unity9](https://user-images.githubusercontent.com/29133489/30199037-e09bf60e-94ab-11e7-80de-923d548d1745.PNG)
+
+<br>
+<br>
+
+画像真ん中の「**less than** $100,000~」の項目を選択し、
+Nextをクリックします。
+<br>
+<br>
+次にアンケートが始まるのでそれに解答していきます。
+
+全て入力し終えたら最後にOKをクリックします。
+<br>
+「Thank you!」と表示されたら成功です。
+
+「Start Using Unity」をクリックしてUnityを始めましょう。
+
 <br>
 <br>

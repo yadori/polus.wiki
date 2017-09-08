@@ -1,7 +1,7 @@
 
 
 
->## **Unityのインストール**
+## **Unityのインストール**
 Unityのダウンロードページに飛びます。
 
 https://unity3d.com/jp/get-unity
@@ -88,7 +88,7 @@ https://unity3d.com/jp/unity/qa/patch-releases?_ga=2.173344939.900913877.1504834
 <br>
 <br>
 <br>
->## **Unityのアカウント取得**
+## **Unityのアカウント取得**
 <br>
 インストールしたUnityを起動します。
 

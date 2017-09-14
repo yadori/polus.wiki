@@ -72,6 +72,7 @@ Save pablic keyをクリックして「公開鍵」を名前を付けて保存�
 
 <br>
 
+![pagent](https://user-images.githubusercontent.com/29133489/30419332-f226ce98-9970-11e7-9f5d-b19aee9fc0cb.PNG)
 
 <br>
 <br>
@@ -116,7 +117,8 @@ Pageant Key Listのウィンドウが出るので、Add Keyで先ほど生成し
 <br>
 ※忘れがちな点  
 SourceTreeを使う際は、PCを起動するごとにPageant Key Listから秘密鍵をAddしてください。  
-cloneやpushなどの際に使用するため、Addしていない状態で行うと警告（error）が出てしまいます。
+cloneやpushなどの際に使用するため、  
+Addしていない状態で行うと警告（error）が出てしまいます。
 <br>
 <br>
 <br>

@@ -60,6 +60,7 @@ Type of key to generateが"SSH-2 RSA"であることを確認します。
 マウスの動きによって乱数が発生し鍵になります。
 <br>
 <br>
+<br>
 鍵ができたら  Save private keyをクリックして「秘密鍵」を、  
 Save pablic keyをクリックして「公開鍵」を名前を付けて保存します。  
 保存場所はしっかり覚えておきましょう。
@@ -69,13 +70,21 @@ Save pablic keyをクリックして「公開鍵」を名前を付けて保存�
 [ツール]→ [SSHエージェントを起動]を選択します。  
 すると、タスクバーに以下の画像のようなPagentアイコンがあるので、これをクリックします。  
 
-Pageant Key Listのウィンドウが出るので、Add Keyで先ほど生成した拡張子が「.ppk」である  
+<br>
+
+
+<br>
+<br>
+<br>
+Pageant Key Listのウィンドウが出るので、Add Keyで先ほど生成した拡張子が「.ppk」である
+  
 "秘密鍵"（PuTTY秘密鍵ファイル）を選択し、Addします。
 <br>
 <br>
 次に、GitHubに公開鍵を登録します。
 <br>
 公開鍵のファイルを何か適当なエディタで開いて中身を確認します。  
+
 例えばGoogle Chromeを開き、
 <br>
 <br>
@@ -84,11 +93,12 @@ Pageant Key Listのウィンドウが出るので、Add Keyで先ほど生成し
 <br>
 <br>
 
-そこに公開鍵のファイルをドラッグすると
+以下のように公開鍵のファイルをドラッグすると
 <br>
 <br>
 
-![drag](https://user-images.githubusercontent.com/29133489/30415662-fc411b2a-9963-11e7-911d-65262ca07ea9.PNG)
+![dragkan](https://user-images.githubusercontent.com/29133489/30417513-fa01c9b6-996a-11e7-8d45-292c6cde0dc0.png)
+
 
 <br>
 このように中身が確認できます。
@@ -97,72 +107,16 @@ Pageant Key Listのウィンドウが出るので、Add Keyで先ほど生成し
 <br>
 
 ![key](https://user-images.githubusercontent.com/29133489/30415671-10580484-9964-11e7-9854-76d6a975a365.PNG)
-<br>
-<br>
+
 この公開鍵の中身をすべてコピーします。  
+
 浦田さんが公開鍵をGithubに登録してくださるので、  
-浦田さんにコピーした公開鍵の中身をメールで送ります。
-
-
-
-
-
-
-
-
-[Macでの手順]
-
-①新しい鍵を作る
-ターミナルを起動してssh-keygen -t rsaを実行
-↓
-Enter file in which to save the key (/Users/teru0rc4/.ssh/id_rsa):
-と入力を求められるので何かつける名前がある場合はここで入力してあげてください。
-enterするとid_rsaという名前が自動的につきます。
-
-
-
-
-②Key Commentを入力する
-Enter passphrase (empty for no passphrase):
-と入力を求められる。
-※ここは入力しなくても問題ありません。パスワードを入力するとリポジトリをクローンする毎にパスワード入力を求められますのでかなり面倒です。
-（外部からサブモジュールを設定していると数十回に及ぶことも、、、）
-
-
-
-
-③パスフレーズを設定する
-Enter same passphrase again:
-と入力を求められる。
-※ここも入力しなくて問題ありません。
-
-
-
-
-④作成した鍵をsshエージェントに保存
-ssh-add ~/.ssh/id_rsaを実行
-Identity added:~~~のようなことが出ればOKです。
-
-
-
-
-⑤クリップボードにSSHキーをコピー
-pbcopy < ~/.ssh/id_rsa.pubを実行
-
-
-
-
-⑥GitHubに公開鍵を登録する
-GitHubにアクセスして、SettingページのSSHの設定を開いてください。
-右上に [New SSH Key]ボタンがあるので、クリックする。
-すると Add an SSH Key フォームが表示される。
-Titleは特に必要ないですが、適当に覚えやすいのを書くとよいです。
-Keyに⑤でクリップボードにコピーしたものをペーストしてください。
-公開鍵のファイルを何か適当なエディタで開いて中身を確認する。
-
-
-
-
-
-
-
+浦田さんに公開鍵の登録をお願いするメールを公開鍵のコピーを貼り付けし送ります。  
+<br>
+<br>
+※忘れがちな点  
+SourceTreeを使う際は、PCを起動するごとにPageant Key Listから秘密鍵をAddしてください。  
+cloneやpushなどの際に使用するため、Addしていない状態で行うと警告（error）が出てしまいます。
+<br>
+<br>
+<br>
